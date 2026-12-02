@@ -1,3 +1,5 @@
+**As of this moment does not work for fortnite. I will look into updating this to support that (soon TM)**
+
 ***Simple nvidia secure boot fix. On fedora (should work on fedora adjacent non immutable distros)***
 
  - Basically while secure boot is still working, until you do this, nouvou is being used. Meaning no hdmi 2.1 or other nvidia closed source perks
